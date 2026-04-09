@@ -1,0 +1,12 @@
+{
+    "biphenyl": [1602],
+    "fluorene": [1602],
+    "naphthalene": [1377, 1623],
+    "anthracene": [1410, 16338],
+    "1-methylanthracene": [1399, 1626],
+    "phenanthrene": [1353, 1612],
+    "tetracene": [1386, 1611],
+    "pyrene": [1399, 1623],
+    "fluoranthene": [1419, 1605],
+    "perylene": [1301, 1375, 1590]
+}
